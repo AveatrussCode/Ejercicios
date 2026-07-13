@@ -8,6 +8,7 @@ class Vector{
         int index;
 
         Vector(int);
+        Vector(const Vector& otro);
         ~Vector();
         bool insert(int);
         bool impri() ;

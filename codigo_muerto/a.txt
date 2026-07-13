@@ -1,0 +1,4 @@
+PROGRAM ejemplo;
+BEGIN
+    a := 4;
+END.

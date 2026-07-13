@@ -1,0 +1,11 @@
+PROGRAM VERINPAR;
+VAR
+    numero : INTEGER
+BEGIN
+    WRITE ('ingrese numero')
+    READ (numero);
+    IF ODD(numero) THEN
+        WRITE ('Numero impar')
+    ELSE
+        WRITE ('Numero par') 
+END.

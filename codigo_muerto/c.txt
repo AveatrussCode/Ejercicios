@@ -1,0 +1,11 @@
+PROGRAM SUMA;
+CONST
+  maximo = 10;
+VAR
+  num1, num2, suma : INTEGER;
+PROCEDURE SUMAR;
+BEGIN
+  suma := num1 + num2;
+  IF (suma > maximo) THEN
+    WRITELN('Supera maximo');
+END.

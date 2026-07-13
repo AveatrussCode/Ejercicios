@@ -1,0 +1,9 @@
+hello
+var : 458
+text fil ID
+BEGIN 
+
+    IF ODD(numero) THEN
+        WRITE ('Numero impar')
+    ELSE
+END

@@ -6,6 +6,16 @@ Vector::Vector(int n){
     this->datos = new int[tam];
     index = 0;
 }
+Vector::Vector(const Vector& otro) {
+    tam = otro.tam;
+    index = otro.index;
+
+    datos = new int[tam];
+
+    for (int i = 0; i < index; i++) {
+        datos[i] = otro.datos[i];
+    }
+}
 Vector::~Vector(){
     delete this->datos;
     tam = 0;
